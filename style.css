@@ -1,0 +1,92 @@
+/* Background gradient */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main container styling */
+.big-container {
+  background: #ffffffcc;
+  width: 90%;
+  max-width: 700px;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Buttons and layout */
+.btn-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #4cafef;
+  color: white;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: #3e9ce8;
+  transform: scale(1.03);
+}
+
+.next-btn {
+  margin-top: 20px;
+  background: #7ad66f;
+}
+
+.next-btn:hover {
+  background: #67c85c;
+}
+
+.timer {
+  font-size: 20px;
+  color: #ff4d4d;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Answer button states */
+.answer-btn {
+  background: #e0ecff;
+  color: #333;
+}
+
+.answer-btn.selected {
+  background: #7ab6ff;
+  color: #fff;
+}
+
+.answer-btn.correct {
+  background: #4caf50;
+  color: #fff;
+}
+
+.answer-btn.wrong {
+  background: #f44336;
+  color: #fff;
+}
+
+.hide {
+  display: none;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
